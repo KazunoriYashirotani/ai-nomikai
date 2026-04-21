@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第4回 AI×お酒×交流 AI飲み会 | 名古屋・栄</title>
+<meta name="description" content="食事とお酒を楽しみながら、AIについて気軽に語る交流イベント。2025年5月27日（水）19:00〜 名古屋市中区栄">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#080c28;color:#fff;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',Meiryo,sans-serif;overflow-x:hidden;}
+
+/* ===== HERO ===== */
+.hero{background:#080c28;text-align:center;}
+.hero-top{padding:48px 24px 36px;position:relative;overflow:hidden;}
+.stars{position:absolute;inset:0;pointer-events:none;}
+.star{position:absolute;background:#fff;border-radius:50%;}
+
+.kai-badge{display:inline-block;background:#ffd764;color:#1a0f00;font-size:13px;font-weight:700;padding:6px 18px;border-radius:20px;margin-bottom:22px;letter-spacing:2px;}
+.hero-title{font-size:48px;font-weight:900;line-height:1.1;margin-bottom:8px;letter-spacing:-1px;}
+.hero-title .ai{color:#ffd764;font-size:56px;}
+.hero-title .sake{color:#ff9ed4;}
+.hero-title .koryu{color:#7dd3fc;}
+.hero-sub-title{font-size:26px;font-weight:900;margin-bottom:10px;color:#fff;}
+.hero-desc{font-size:15px;color:rgba(255,255,255,0.6);margin-bottom:32px;letter-spacing:1px;}
+
+.urgency-bar{background:#1a0a0a;border:1px solid #ff4444;border-radius:14px;padding:18px 24px;max-width:360px;margin:0 auto 32px;}
+.urgency-label{font-size:12px;color:#ff8080;letter-spacing:2px;font-weight:700;margin-bottom:8px;}
+.seats-row{display:flex;align-items:center;justify-content:center;gap:8px;}
+.seats-num{font-size:56px;font-weight:900;color:#ff6060;line-height:1;}
+.seats-unit{font-size:15px;color:rgba(255,255,255,0.6);line-height:1.4;}
+.bar-wrap{background:rgba(255,255,255,0.1);border-radius:4px;height:8px;margin-top:12px;overflow:hidden;}
+.bar-fill{background:#ff6060;height:100%;width:40%;border-radius:4px;}
+.bar-label{font-size:12px;color:rgba(255,255,255,0.4);margin-top:6px;}
+
+.cta-btn{display:inline-block;background:#ffd764;color:#1a0f00;font-size:19px;font-weight:900;padding:18px 52px;border-radius:50px;text-decoration:none;letter-spacing:1px;border:3px solid #ffb800;box-shadow:0 0 32px rgba(255,215,100,0.45);transition:transform .15s,box-shadow .15s;}
+.cta-btn:hover{transform:scale(1.04);box-shadow:0 0 48px rgba(255,215,100,0.65);}
+.cta-sub{font-size:12px;color:rgba(255,255,255,0.35);margin-top:12px;}
+
+/* ===== SECTIONS ===== */
+.section{padding:44px 24px;max-width:640px;margin:0 auto;}
+.sec-tag{display:inline-flex;align-items:center;gap:8px;margin-bottom:16px;}
+.sec-tag-dot{width:10px;height:10px;border-radius:50%;background:#ffd764;}
+.sec-tag-text{font-size:11px;font-weight:700;letter-spacing:3px;color:#ffd764;text-transform:uppercase;}
+.sec-title{font-size:26px;font-weight:900;margin-bottom:24px;line-height:1.3;}
+.divider{height:1px;background:rgba(255,255,255,0.07);margin:0 24px;}
+
+/* ===== INFO CARD ===== */
+.info-glass{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.12);border-radius:18px;padding:24px;}
+.info-row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.06);align-items:flex-start;}
+.info-row:last-child{border-bottom:none;padding-bottom:0;}
+.info-row:first-child{padding-top:0;}
+.info-icon-box{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;}
+.icon-date{background:rgba(124,58,237,0.2);}
+.icon-place{background:rgba(16,185,129,0.2);}
+.icon-fee{background:rgba(245,158,11,0.2);}
+.info-label{font-size:11px;color:rgba(255,255,255,0.4);margin-bottom:5px;letter-spacing:1px;}
+.info-val{font-size:16px;font-weight:700;color:#fff;line-height:1.5;}
+.info-val a{color:#7dd3fc;font-size:13px;font-weight:400;text-decoration:none;}
+.info-val a:hover{text-decoration:underline;}
+.info-note{font-size:12px;color:rgba(255,255,255,0.4);margin-top:3px;}
+
+/* ===== APPEAL ===== */
+.appeal-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.appeal-card{border-radius:16px;padding:22px 18px;text-align:center;}
+.appeal-card.c1{background:rgba(124,58,237,0.15);border:1px solid rgba(124,58,237,0.3);}
+.appeal-card.c2{background:rgba(16,185,129,0.12);border:1px solid rgba(16,185,129,0.25);}
+.appeal-card.c3{background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.25);}
+.appeal-card.c4{background:rgba(239,68,68,0.12);border:1px solid rgba(239,68,68,0.25);}
+.appeal-icon{font-size:36px;margin-bottom:12px;display:block;}
+.appeal-title{font-size:15px;font-weight:700;margin-bottom:8px;}
+.appeal-desc{font-size:13px;color:rgba(255,255,255,0.65);line-height:1.7;}
+
+/* ===== TARGET ===== */
+.target-cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;}
+.target-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:20px 12px;text-align:center;}
+.target-icon{font-size:32px;margin-bottom:10px;display:block;}
+.target-text{font-size:13px;color:rgba(255,255,255,0.85);line-height:1.6;}
+
+/* ===== REQUEST ===== */
+.request-box{background:rgba(125,211,252,0.07);border:1px solid rgba(125,211,252,0.25);border-radius:18px;padding:28px;}
+.request-title{font-size:17px;font-weight:700;color:#7dd3fc;margin-bottom:12px;}
+.request-body{font-size:15px;color:rgba(200,235,255,0.85);line-height:1.9;}
+
+/* ===== FOOTER CTA ===== */
+.footer-cta{background:#0a0e2e;border-top:2px solid rgba(255,215,100,0.3);text-align:center;padding:52px 24px 44px;}
+.popular-badge{background:#ff4444;color:#fff;font-size:11px;font-weight:700;padding:4px 14px;border-radius:12px;letter-spacing:1px;display:inline-block;margin-bottom:16px;}
+.footer-title{font-size:24px;font-weight:900;margin-bottom:10px;}
+.footer-sub{color:rgba(255,255,255,0.6);font-size:15px;margin-bottom:32px;line-height:1.9;}
+.footer-remain{font-size:13px;color:rgba(255,255,255,0.3);margin-top:18px;}
+.footer-org{font-size:12px;color:rgba(255,255,255,0.25);margin-top:8px;}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:480px){
+  .hero-title{font-size:36px;}
+  .hero-title .ai{font-size:44px;}
+  .hero-sub-title{font-size:20px;}
+  .appeal-grid{grid-template-columns:1fr 1fr;}
+  .target-cards{grid-template-columns:1fr 1fr 1fr;}
+  .cta-btn{font-size:16px;padding:16px 36px;}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-top">
+    <div class="stars" id="stars"></div>
+
+    <div class="kai-badge">🎉 第4回 開催決定！</div>
+
+    <div class="hero-title">
+      <span class="ai">AI</span> × <span class="sake">お酒</span> × <span class="koryu">交流</span>
+    </div>
+    <div class="hero-sub-title">セミナーじゃない、AI飲み会</div>
+    <div class="hero-desc">食事とお酒を楽しみながら、AIについて気軽に語る夜</div>
+
+    <div class="urgency-bar">
+      <div class="urgency-label">⚠️ 残席わずか！お早めに</div>
+      <div class="seats-row">
+        <div class="seats-num">15</div>
+        <div class="seats-unit">名<br><span style="font-size:11px;">のみ</span></div>
+      </div>
+      <div class="bar-wrap">
+        <div class="bar-fill"></div>
+      </div>
+      <div class="bar-label">10名申込み済み / 定員25名</div>
+    </div>
+
+    <a class="cta-btn" href="https://forms.gle/TUVAFav19eZBp4hc7" target="_blank">✨ 今すぐ申し込む</a>
+    <div class="cta-sub">※ 定員になり次第、受付終了</div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- EVENT INFO -->
+<div class="section">
+  <div class="sec-tag">
+    <div class="sec-tag-dot"></div>
+    <div class="sec-tag-text">Event Info</div>
+  </div>
+  <div class="sec-title">📋 イベント詳細</div>
+  <div class="info-glass">
+    <div class="info-row">
+      <div class="info-icon-box icon-date">📅</div>
+      <div>
+        <div class="info-label">日時</div>
+        <div class="info-val">2025年5月27日（水）19:00〜21:00</div>
+        <div class="info-note">受付：18:45〜19:00</div>
+      </div>
+    </div>
+    <div class="info-row">
+      <div class="info-icon-box icon-place">📍</div>
+      <div>
+        <div class="info-label">場所</div>
+        <div class="info-val">昭和ビル 3A</div>
+        <div class="info-note">〒460-0008 名古屋市中区栄3丁目4-25</div>
+        <div style="margin-top:8px;"><a href="https://maps.app.goo.gl/bxxJNQ2qZcNbDJ4y7" target="_blank">📍 Googleマップで見る →</a></div>
+      </div>
+    </div>
+    <div class="info-row">
+      <div class="info-icon-box icon-fee">💴</div>
+      <div>
+        <div class="info-label">参加費</div>
+        <div class="info-val" style="font-size:24px;color:#ffd764;">¥5,000</div>
+        <div class="info-note">当日現金でのお支払い</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- APPEAL -->
+<div class="section">
+  <div class="sec-tag">
+    <div class="sec-tag-dot" style="background:#ff9ed4;"></div>
+    <div class="sec-tag-text" style="color:#ff9ed4;">Why Join</div>
+  </div>
+  <div class="sec-title">🔥 このイベントの魅力</div>
+  <div class="appeal-grid">
+    <div class="appeal-card c1">
+      <span class="appeal-icon">🍶</span>
+      <div class="appeal-title">お酒を飲みながら</div>
+      <div class="appeal-desc">堅苦しくなく、リラックスした雰囲気でAIを学ぶ</div>
+    </div>
+    <div class="appeal-card c2">
+      <span class="appeal-icon">💡</span>
+      <div class="appeal-title">業務直結の内容</div>
+      <div class="appeal-desc">最新AIツールや実践ワークで明日から使えるヒントを</div>
+    </div>
+    <div class="appeal-card c3">
+      <span class="appeal-icon">🤝</span>
+      <div class="appeal-title">異業種交流</div>
+      <div class="appeal-desc">新たなビジネスチャンスや人脈が生まれる場</div>
+    </div>
+    <div class="appeal-card c4">
+      <span class="appeal-icon">🗣️</span>
+      <div class="appeal-title">ざっくばらん</div>
+      <div class="appeal-desc">なんでも聞ける・話せる、フラットな情報交換</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- TARGET -->
+<div class="section">
+  <div class="sec-tag">
+    <div class="sec-tag-dot" style="background:#7dd3fc;"></div>
+    <div class="sec-tag-text" style="color:#7dd3fc;">For You</div>
+  </div>
+  <div class="sec-title">👥 こんな方におすすめ</div>
+  <div class="target-cards">
+    <div class="target-card">
+      <span class="target-icon">👔</span>
+      <div class="target-text">経営者・<br>個人事業主</div>
+    </div>
+    <div class="target-card">
+      <span class="target-icon">🤖</span>
+      <div class="target-text">AI初心者・<br>これから学びたい方</div>
+    </div>
+    <div class="target-card">
+      <span class="target-icon">🌐</span>
+      <div class="target-text">異業種と<br>交流したい方</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- REQUEST -->
+<div class="section">
+  <div class="sec-tag">
+    <div class="sec-tag-dot" style="background:#34d399;"></div>
+    <div class="sec-tag-text" style="color:#34d399;">Request</div>
+  </div>
+  <div class="sec-title">💬 リクエスト大歓迎！</div>
+  <div class="request-box">
+    <div class="request-title">あなたの「聞きたい」を持ってきて</div>
+    <div class="request-body">「○○について詳しく知りたい」「△△アプリの使い方が聞きたい」など、気になることを申し込みフォームの備考欄に書いてください。<br><br>皆様のリクエストが、より有意義な会をつくります！</div>
+  </div>
+</div>
+
+<!-- FOOTER CTA -->
+<div class="footer-cta">
+  <div class="popular-badge">🔥 毎回大好評開催中</div>
+  <div class="footer-title">お早めにお申し込みを！</div>
+  <div class="footer-sub">早期満席が予想されます。<br>ご参加希望の方は今すぐどうぞ。</div>
+  <a class="cta-btn" href="https://forms.gle/TUVAFav19eZBp4hc7" target="_blank">✨ 申し込みフォームへ</a>
+  <div class="footer-remain">残席 15名 / 定員 25名</div>
+  <div class="footer-org">主催：ミミライル（ヤッシー）</div>
+</div>
+
+<script>
+const wrap = document.getElementById('stars');
+for(let i=0;i<60;i++){
+  const s=document.createElement('div');
+  s.className='star';
+  const size=Math.random()*2.5+0.5;
+  s.style.cssText='width:'+size+'px;height:'+size+'px;left:'+Math.random()*100+'%;top:'+Math.random()*100+'%;opacity:'+(Math.random()*0.7+0.1)+';';
+  wrap.appendChild(s);
+}
+</script>
+</body>
+</html>
